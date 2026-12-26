@@ -1,5 +1,7 @@
 # tube-search-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-archivarix-com-tube-search-mcp-641fa2ca/badge.svg)](https://www.tensorblock.co/mcp/servers/github-archivarix-com-tube-search-mcp-641fa2ca)
+
 MCP server for [Archivarix Tube Search](https://tube.archivarix.net) — search archived YouTube videos via AI assistants.
 
 Search over 1 billion YouTube videos indexed since 2005. Find deleted videos, metadata, thumbnails, and subtitles.
